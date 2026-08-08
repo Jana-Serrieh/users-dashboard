@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    background: #f4f6f8;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+/* Search */
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#searchInput {
+    width: 300px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+
+/* Loading */
+
+.loading-container {
+    text-align: center;
+    font-size: 18px;
+}
+
+
+/* Users */
+
+.user-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+.user-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.user-card h3 {
+    margin-top: 0;
+}
+
+
+/* Chart */
+
+.chart-container {
+    width: 80%;
+    margin: 40px auto;
+}
+
+
+/* Error */
+
+.error-container {
+    text-align: center;
+    color: red;
+}

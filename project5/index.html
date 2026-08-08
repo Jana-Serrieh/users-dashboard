@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!--Title-->
+    <h2>Users Dashboard</h2>
+
+    <!--Search-->
+    <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Search by name...">
+    </div>
+
+    <!--Loading-->
+    <div class="loading-container">
+        <p id="loadingMessage">Loading users...</p>
+    </div>
+
+    <!--User Container-->
+    <div class="user-container" id="usersContainer">
+    </div>
+
+    <!--Chart Container-->
+    <div class="chart-container">
+        <canvas id="usersChart"></canvas>
+    </div>
+
+    <!--Error Container-->
+    <div class="error-container">
+        <p id="errorMessage"></p>
+    </div>
+
+</body>
+<script src="main.js"></script>
+
+</html>
