@@ -5,39 +5,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Users Dashboard</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
-
-    <!--Title-->
+    <!-- Title -->
     <h2>Users Dashboard</h2>
 
-    <!--Search-->
+    <!-- Search -->
     <div class="search-container">
         <input type="text" id="searchInput" placeholder="Search by name...">
     </div>
 
-    <!--Loading-->
+    <!-- Loading -->
     <div class="loading-container">
-        <p id="loadingMessage">Loading users...</p>
+        <p id="loadingMessage">
+            Loading users...
+        </p>
     </div>
 
-    <!--User Container-->
-    <div class="user-container" id="usersContainer">
-    </div>
-
-    <!--Chart Container-->
-    <div class="chart-container">
-        <canvas id="usersChart"></canvas>
-    </div>
-
-    <!--Error Container-->
+    <!-- Error -->
     <div class="error-container">
         <p id="errorMessage"></p>
     </div>
 
+    <!-- Users -->
+    <div class="user-container" id="usersContainer">
+    </div>
+
+    <!-- Chart -->
+    <div class="chart-container">
+        <canvas id="usersChart"></canvas>
+    </div>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Main.js -->
+    <script type="module" src="./main.js"></script>
+
 </body>
-<script src="main.js"></script>
 
 </html>
